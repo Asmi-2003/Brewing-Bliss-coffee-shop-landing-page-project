@@ -1,0 +1,124 @@
+
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+     line-height: 1.6;
+     color: #333;
+}
+
+header {
+     background: #6b4f3f;
+     color: #fff;
+     padding: 1rem 2rem;
+     position: sticky;
+     top: 0;
+}
+
+nav {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+nav ul {
+     display: flex;
+     list-style: none;
+}
+
+nav ul li {
+     margin-left: 1.5rem;
+}
+
+nav ul li a {
+     color: #fff;
+     text-decoration: none;
+     font-weight: bold;
+}
+
+
+.hero h1 {
+     font-size:xx-large;
+     font-weight: bold;      
+     text-shadow: 2px 2px 6px ;
+
+}
+
+
+.hero {
+     background: url('coffee-home.jpeg') no-repeat center center/cover;
+     height: 100vh;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     color: #fff;
+     text-align: center;
+}
+
+.hero .btn {
+     background: #fff;
+     color: #6b4f3f;
+     padding: 0.7rem 1.5rem;
+     text-decoration: none;
+     border-radius: 5px;
+     margin-top: 1rem;
+}
+
+.menu-cards {
+     display: flex;
+     justify-content: center;
+     gap: 2rem;
+     padding: 2rem;
+     flex-wrap: wrap;
+}
+
+.card {
+     border: 1px solid #ddd;
+     border-radius: 10px;
+     overflow: hidden;
+     width: 250px;
+     text-align: center;
+     box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+     transition: transform 0.3s ease;
+}
+
+.card:hover {
+     transform: scale(1.05);
+}
+
+.card img {
+     width: 100%;
+     height: 200px;
+     object-fit: cover;
+}
+
+#about {
+     background: #f4f4f4;
+     text-align: center;
+     padding: 3rem 2rem;
+}
+
+
+#contact {
+     text-align: center;
+     padding: 3rem 2rem;
+}
+
+.social-links a {
+     margin: 0 1rem;
+     color: #6b4f3f;
+     text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+     text-align: center;
+     padding: 1rem;
+     background: #6b4f3f;
+    color: #fff;
+}
